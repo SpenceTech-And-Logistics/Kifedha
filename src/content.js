@@ -47,7 +47,7 @@ export const offices = [
   { name: "Kitengela", short: "Kitengela", ll: [-1.477, 36.960], where: "Milele Centre, behind Equity Bank, Kitengela", phone: "0792 239 046", email: "kitengela@kifedha.co.ke" },
   { name: "Rongai", short: "Rongai", ll: [-1.396, 36.760], where: "Rescom House, along Magadi Road, Rongai", phone: "0726 370 578", email: "rongai@kifedha.co.ke" },
   { name: "Thika", short: "Thika", ll: [-1.039, 37.083], where: "Commercial Street, Thika Business Centre, above Naivas Supermarket, 3rd floor, Room 2", phone: "0759 644 338", email: "thika@kifedha.co.ke" },
-  { name: "Ruiru", short: "Ruiru", ll: [-1.146, 36.961], where: "Ruiru, Kiambu County" },
+  { name: "Ruiru", short: "Ruiru", ll: [-1.146, 36.961], where: "Nairoview Plaza, Ground floor, Ruiru" },
 ]
 
 export const events = [
